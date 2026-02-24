@@ -1,0 +1,11 @@
+{
+    "keyboard_name": "jckb",
+    "maintainer": "jonco",
+    "manufacturer": "your_company_or_name",
+    "url": "https://qmk.fm/",
+    "usb": {
+        "device_version": "1.0.0",
+        "pid": "0x1234",
+        "vid": "0x5678"
+    }
+}
